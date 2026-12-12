@@ -117,11 +117,11 @@ export default function Page() {
         <div className="my-4 mt-10 flex space-x-8">
           <LinkedInLink text="Linkedin" color="black" />
           <a
-            href="mailto:anton.homenko@gmail.com"
+            href="mailto:studio@itgenius.com.ua"
             className="flex items-center text-gray-700 hover:text-black"
           >
             <FaEnvelope size={24} />
-            <span className="ml-1.5">anton.homenko@gmail.com</span>
+            <span className="ml-1.5">studio@itgenius.com.ua</span>
           </a>
         </div>
       </div>
